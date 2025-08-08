@@ -1,3 +1,4 @@
+```bash
 usage: main.py [-h] [-pub PUB] [-priv PRIV] [-jwks] [--kid KID] [--jku JKU]
                [--gen-token] [--get-secret GET_SECRET]
 
@@ -11,3 +12,5 @@ options:
   --gen-token           Generate token.
   --get-secret GET_SECRET
                         URL to get secret trough SQLi
+
+```
